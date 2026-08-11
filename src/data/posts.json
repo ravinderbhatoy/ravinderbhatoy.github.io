@@ -1,14 +1,14 @@
 [
-    {
-        "title": "Readings",
-        "desc": "Books I have read",
-        "url": "reads",
-        "date": "7 Aug, 2026"
-    },
-    {
-        "url":"peak-productivity",
-        "title":"Peak Productivity",
-        "desc":"How I spent my summer vocations",
-        "date":"10 Aug, 2026"
-    }
+  {
+    "url": "peak-productivity",
+    "title": "Peak Productivity",
+    "desc": "How I spent my summer vocations",
+    "date": "10 Aug, 2026"
+  },
+  {
+    "title": "Readings",
+    "desc": "Books I have read",
+    "url": "reads",
+    "date": "7 Aug, 2026"
+  }
 ]
