@@ -95,6 +95,53 @@ hr {
     max-width: 2rem;
 }
 
+.about-img {
+    border-radius: 10px;
+    width: 100%;
+    max-width: 280px;
+    flex: 1;
+    --scale: 1;
+    --transition-duration: 250ms;
+    scale: var(--scale);
+    transition: scale var(--transition-duration) ease-in-out;
+}
+
+.about-img:hover {
+    --scale: 1.05;
+}
+
+.about-section p {
+    width: 100%;
+    margin-top: 5rem;
+    flex: 1;
+}
+
+.about-section h1 {
+    font-family: var(--subheading-font) !important;
+    margin-block: 1.5rem;
+}
+
+.about-section {
+    display: flex;
+    align-items: start;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+    .about-section {
+        flex-direction: column;
+    }
+
+    .about-section p {
+        margin-top: 0.5rem;
+    }
+
+    .about-image {
+        max-width: 400px;
+    }
+}
+
 /* Markdown & Content Typography */
 main h2,
 main h3,
@@ -103,6 +150,11 @@ main h4 {
     color: var(--primary-color);
     margin-top: 1.5rem;
     margin-bottom: 0.75rem;
+}
+
+main h1 {
+    font-size: 1.5rem;
+    margin-top: 1.5rem;
 }
 
 main p {

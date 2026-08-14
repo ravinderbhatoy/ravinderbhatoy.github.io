@@ -1,7 +1,8 @@
 ---
 layout: ../../layouts/BaseLayout.astro
-title: Reads
 ---
+
+# Peak Productivity
 
 After completing my second semester, it was time for our summer training. I chose to go with online training because I wanted to study Data Structures and Algorithms (for upcoming placements & internships) and make my own projects. This was also the period during which I put in the most hours of study I had ever done in my life.
 

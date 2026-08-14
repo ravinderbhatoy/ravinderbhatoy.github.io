@@ -3,7 +3,7 @@ layout: ../../layouts/BaseLayout.astro
 title: Reads
 ---
 
-## Favorites
+# Favorites
 
 1. How To Win Friends & Influence People
 2. The Four Agreements
@@ -13,7 +13,7 @@ title: Reads
 6. The Alchemist
 7. Psychology of Money
 
-## In Progress
+### In Progress
 
 1. Meditations by Marcus Aurelius
 2. A Thousand Splendid Suns
