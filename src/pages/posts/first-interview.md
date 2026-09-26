@@ -2,7 +2,7 @@
 layout: ../../layouts/BaseLayout.astro
 ---
 
-# Infosys SP Interview Experience
+# Infosys DSE/SP Interview Experience
 
 Sharing my experience because it might be helpful for those preparing for placements.
 
@@ -123,7 +123,7 @@ One thing I learned from this process is that you don't necessarily need to know
 
 Having **strong fundamentals**, being comfortable with **DSA**, being able to **clearly explain your approach**, and being **honest when you don't know something** can make a big difference.
 
-I hope this experience helps anyone preparing for the **Infosys SP interview**.
+I hope this experience helps anyone preparing for the **Internship/Job Inteviews**.
 
 I will update this post once I receive the result from their side.
 
