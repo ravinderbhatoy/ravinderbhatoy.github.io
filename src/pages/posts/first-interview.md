@@ -51,6 +51,7 @@ One thing I noticed is that they asked about **almost everything I had mentioned
 ## ☁️ Cloud
 
 * What is EC2?
+* Cloud models (IaaS, PaaS, SaaS)?
 
 ## 🐼 Pandas / Scikit-learn
 
