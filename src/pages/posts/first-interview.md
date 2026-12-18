@@ -129,3 +129,8 @@ I hope this experience helps anyone preparing for the **Internship/Job Inteviews
 I will update this post once I receive the result from their side.
 
 All the best to everyone preparing! ❤️
+
+### Update
+
+After the interview results came out, I got selected for **DSE**.
+
